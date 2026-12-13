@@ -1,0 +1,207 @@
+{
+  "extName": {
+    "message": "MCP Browser Bridge"
+  },
+  "extDescription": {
+    "message": "Connects Google Chrome to any MCP AI agent with per-agent tab groups, dynamic name & color, animated cursor, and CDP automation."
+  },
+  "actionTitle": {
+    "message": "MCP Browser Bridge"
+  },
+  "actionTitleConnected": {
+    "message": "MCP Browser Bridge — Connected to $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "popupTitle": {
+    "message": "MCP Browser Bridge"
+  },
+  "popupSubtitle": {
+    "message": "Universal browser control via MCP"
+  },
+  "statusWaiting": {
+    "message": "Waiting for MCP client…"
+  },
+  "statusConnectedTo": {
+    "message": "Connected to $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "statusRunning": {
+    "message": "$1 is running…",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "btnAddCurrentTab": {
+    "message": "+ Add current tab to group"
+  },
+  "btnNewTab": {
+    "message": "New tab"
+  },
+  "btnStopDebugger": {
+    "message": "Stop debugger"
+  },
+  "btnUngroup": {
+    "message": "Ungroup"
+  },
+  "btnUngroupTitle": {
+    "message": "Remove the $1 group without closing tabs",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Tabs in $1 group",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "emptyTabs": {
+    "message": "No tabs in group. Add one or start a task from your MCP agent."
+  },
+  "sectionActivity": {
+    "message": "Recent activity"
+  },
+  "btnReconnect": {
+    "message": "Reconnect"
+  },
+  "emptyActivity": {
+    "message": "No commands executed yet."
+  },
+  "settingsSummary": {
+    "message": "Connection settings"
+  },
+  "labelPort": {
+    "message": "WebSocket port (default 19222)"
+  },
+  "labelTokenPrefix": {
+    "message": "Optional token"
+  },
+  "placeholderToken": {
+    "message": "Leave empty if unused"
+  },
+  "labelGroupTitle": {
+    "message": "Default tab group name (when agent sends none)"
+  },
+  "labelIdleDetach": {
+    "message": "Auto-detach debugger after idle (sec, 0 = off)"
+  },
+  "btnSaveReconnect": {
+    "message": "Save and reconnect"
+  },
+  "tabDotStopped": {
+    "message": "Stopped by user"
+  },
+  "tabDotAttached": {
+    "message": "Debugger attached"
+  },
+  "tabDotIdle": {
+    "message": "In group (not attached)"
+  },
+  "btnResume": {
+    "message": "Resume"
+  },
+  "btnRemoveTabTitle": {
+    "message": "Remove tab from $1 group",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastTabAdded": {
+    "message": "Tab added to $1 group",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastStoppedAll": {
+    "message": "Debugger detached from all tabs"
+  },
+  "toastUngrouped": {
+    "message": "$1 group removed",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastReconnecting": {
+    "message": "Reconnecting…"
+  },
+  "toastSettingsSaved": {
+    "message": "Settings saved"
+  },
+  "overlayTitle": {
+    "message": "$1 is working here",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayConnected": {
+    "message": "Connected via MCP"
+  },
+  "overlayWorking": {
+    "message": "Working…"
+  },
+  "overlayControlled": {
+    "message": "Tab controlled by $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayReady": {
+    "message": "Ready for testing"
+  },
+  "overlayShared": {
+    "message": "Tab shared with $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayResumed": {
+    "message": "Control resumed"
+  },
+  "overlayNavComplete": {
+    "message": "Navigation complete"
+  },
+  "overlayStop": {
+    "message": "Stop"
+  },
+  "overlayStopTitle": {
+    "message": "Disconnect $1 from this tab",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "actTabsContext": { "message": "Checking tabs…" },
+  "actTabsCreate": { "message": "Opening new tab…" },
+  "actTabsClose": { "message": "Closing tab…" },
+  "actNavigate": { "message": "Navigating…" },
+  "actReadPage": { "message": "Reading page structure…" },
+  "actFind": { "message": "Finding elements…" },
+  "actGetPageText": { "message": "Reading page text…" },
+  "actClick": { "message": "Clicking element…" },
+  "actFormInput": { "message": "Filling form field…" },
+  "actKeyboard": { "message": "Sending keyboard input…" },
+  "actHover": { "message": "Hovering element…" },
+  "actScroll": { "message": "Scrolling page…" },
+  "actScreenshot": { "message": "Capturing screenshot…" },
+  "actReadConsole": { "message": "Reading console logs…" },
+  "actReadNetwork": { "message": "Reading network traffic…" },
+  "actGetNetworkResponse": { "message": "Reading API response body…" },
+  "actHandleDialog": { "message": "Handling browser dialog…" },
+  "actDragAndDrop": { "message": "Dragging element…" },
+  "actUploadFile": { "message": "Uploading file…" },
+  "actJavascriptExec": { "message": "Running JavaScript…" },
+  "actWaitFor": { "message": "Waiting for condition…" },
+  "actResizeWindow": { "message": "Resizing window…" },
+  "actFinishSession": { "message": "Finishing browser session…" },
+  "logSessionFinished": {
+    "message": "Session finished (detached $1, closed $2)",
+    "placeholders": {
+      "1": { "content": "$1" },
+      "2": { "content": "$2" }
+    }
+  },
+  "logAutoDetached": {
+    "message": "Auto-detached debugger after idle"
+  },
+  "logUserStopped": {
+    "message": "User stopped tab #$1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "logAddedTab": {
+    "message": "Added tab \"$1\"",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "logDetachedAll": {
+    "message": "Detached debugger from all tabs"
+  },
+  "logUngrouped": {
+    "message": "Ungrouped $1 tab(s)",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "newTabFallback": {
+    "message": "New tab"
+  },
+  "tabFallback": {
+    "message": "Tab #$1",
+    "placeholders": { "1": { "content": "$1" } }
+  }
+}

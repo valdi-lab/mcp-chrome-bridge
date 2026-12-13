@@ -1,0 +1,207 @@
+{
+  "extName": {
+    "message": "MCP Browser Bridge"
+  },
+  "extDescription": {
+    "message": "Collega Google Chrome a qualsiasi agente AI MCP con gruppi di schede per agente, nome e colore dinamici, cursore animato e automazione CDP."
+  },
+  "actionTitle": {
+    "message": "MCP Browser Bridge"
+  },
+  "actionTitleConnected": {
+    "message": "MCP Browser Bridge — Connesso a $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "popupTitle": {
+    "message": "MCP Browser Bridge"
+  },
+  "popupSubtitle": {
+    "message": "Controllo browser universale via MCP"
+  },
+  "statusWaiting": {
+    "message": "In attesa di un client MCP…"
+  },
+  "statusConnectedTo": {
+    "message": "Connesso a $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "statusRunning": {
+    "message": "$1 in esecuzione…",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "btnAddCurrentTab": {
+    "message": "+ Aggiungi scheda corrente al gruppo"
+  },
+  "btnNewTab": {
+    "message": "Nuova scheda"
+  },
+  "btnStopDebugger": {
+    "message": "Stop debugger"
+  },
+  "btnUngroup": {
+    "message": "Sgruppa"
+  },
+  "btnUngroupTitle": {
+    "message": "Rimuove il gruppo $1 senza chiudere le schede",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Schede nel gruppo $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "emptyTabs": {
+    "message": "Nessuna scheda nel gruppo. Aggiungine una o avvia un task dal tuo agente MCP."
+  },
+  "sectionActivity": {
+    "message": "Attività recente"
+  },
+  "btnReconnect": {
+    "message": "Riconnetti"
+  },
+  "emptyActivity": {
+    "message": "Nessun comando eseguito."
+  },
+  "settingsSummary": {
+    "message": "Impostazioni connessione"
+  },
+  "labelPort": {
+    "message": "Porta WebSocket (default 19222)"
+  },
+  "labelTokenPrefix": {
+    "message": "Token opzionale"
+  },
+  "placeholderToken": {
+    "message": "Lascia vuoto se non usato"
+  },
+  "labelGroupTitle": {
+    "message": "Nome gruppo predefinito (se l'agente non ne invia uno)"
+  },
+  "labelIdleDetach": {
+    "message": "Scollega debugger dopo inattività (sec, 0 = off)"
+  },
+  "btnSaveReconnect": {
+    "message": "Salva e riconnetti"
+  },
+  "tabDotStopped": {
+    "message": "Fermato dall'utente"
+  },
+  "tabDotAttached": {
+    "message": "Debugger collegato"
+  },
+  "tabDotIdle": {
+    "message": "Nel gruppo (non collegato)"
+  },
+  "btnResume": {
+    "message": "Riprendi"
+  },
+  "btnRemoveTabTitle": {
+    "message": "Rimuovi scheda dal gruppo $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastTabAdded": {
+    "message": "Scheda aggiunta al gruppo $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastStoppedAll": {
+    "message": "Debugger scollegato da tutte le schede"
+  },
+  "toastUngrouped": {
+    "message": "Gruppo $1 rimosso",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "toastReconnecting": {
+    "message": "Riconnessione in corso…"
+  },
+  "toastSettingsSaved": {
+    "message": "Impostazioni salvate"
+  },
+  "overlayTitle": {
+    "message": "$1 sta lavorando qui",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayConnected": {
+    "message": "Connesso via MCP"
+  },
+  "overlayWorking": {
+    "message": "Esecuzione in corso…"
+  },
+  "overlayControlled": {
+    "message": "Scheda controllata da $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayReady": {
+    "message": "Pronto per i test"
+  },
+  "overlayShared": {
+    "message": "Scheda condivisa con $1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "overlayResumed": {
+    "message": "Controllo ripreso"
+  },
+  "overlayNavComplete": {
+    "message": "Navigazione completata"
+  },
+  "overlayStop": {
+    "message": "Stop"
+  },
+  "overlayStopTitle": {
+    "message": "Scollega $1 da questa scheda",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "actTabsContext": { "message": "Controllo schede…" },
+  "actTabsCreate": { "message": "Apertura nuova scheda…" },
+  "actTabsClose": { "message": "Chiusura scheda…" },
+  "actNavigate": { "message": "Navigazione…" },
+  "actReadPage": { "message": "Lettura struttura pagina…" },
+  "actFind": { "message": "Ricerca elementi…" },
+  "actGetPageText": { "message": "Lettura testo pagina…" },
+  "actClick": { "message": "Click su elemento…" },
+  "actFormInput": { "message": "Compilazione campo…" },
+  "actKeyboard": { "message": "Input tastiera…" },
+  "actHover": { "message": "Passaggio mouse…" },
+  "actScroll": { "message": "Scorrimento pagina…" },
+  "actScreenshot": { "message": "Cattura screenshot…" },
+  "actReadConsole": { "message": "Lettura log console…" },
+  "actReadNetwork": { "message": "Lettura traffico di rete…" },
+  "actGetNetworkResponse": { "message": "Lettura risposta API…" },
+  "actHandleDialog": { "message": "Gestione finestra di dialogo…" },
+  "actDragAndDrop": { "message": "Trascinamento elemento…" },
+  "actUploadFile": { "message": "Caricamento file…" },
+  "actJavascriptExec": { "message": "Esecuzione JavaScript…" },
+  "actWaitFor": { "message": "In attesa di condizione…" },
+  "actResizeWindow": { "message": "Ridimensionamento finestra…" },
+  "actFinishSession": { "message": "Chiusura sessione browser…" },
+  "logSessionFinished": {
+    "message": "Sessione terminata (scollegate $1, chiuse $2)",
+    "placeholders": {
+      "1": { "content": "$1" },
+      "2": { "content": "$2" }
+    }
+  },
+  "logAutoDetached": {
+    "message": "Debugger scollegato per inattività"
+  },
+  "logUserStopped": {
+    "message": "Utente ha fermato la scheda #$1",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "logAddedTab": {
+    "message": "Aggiunta scheda \"$1\"",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "logDetachedAll": {
+    "message": "Scollegato debugger da tutte le schede"
+  },
+  "logUngrouped": {
+    "message": "Sgruppate $1 schede",
+    "placeholders": { "1": { "content": "$1" } }
+  },
+  "newTabFallback": {
+    "message": "Nuova scheda"
+  },
+  "tabFallback": {
+    "message": "Scheda #$1",
+    "placeholders": { "1": { "content": "$1" } }
+  }
+}

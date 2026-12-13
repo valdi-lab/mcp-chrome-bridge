@@ -1,0 +1,18 @@
+{
+  "name": "mcp-chrome-bridge",
+  "version": "1.1.0",
+  "description": "Agent-agnostic Chrome Extension (Manifest V3) + local MCP bridge with dynamic agent name/color, tab groups, animated cursor, and CDP automation",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/valdi-lab/mcp-chrome-bridge.git"
+  },
+  "scripts": {
+    "start": "node mcp-server/index.mjs",
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

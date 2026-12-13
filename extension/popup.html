@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="actionTitle">MCP Browser Bridge</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" class="logo" />
+        <div>
+          <h1 data-i18n="popupTitle">MCP Browser Bridge</h1>
+          <p class="subtitle" data-i18n="popupSubtitle">Universal browser control via MCP</p>
+        </div>
+      </div>
+      <div id="statusBadge" class="status-badge offline">
+        <span class="dot"></span>
+        <span id="statusText" data-i18n="statusWaiting">Waiting for MCP client…</span>
+      </div>
+    </header>
+
+    <section class="actions">
+      <button id="addCurrentBtn" class="btn btn-primary" data-i18n="btnAddCurrentTab">
+        + Add current tab to group
+      </button>
+      <div class="btn-row">
+        <button id="newTabBtn" class="btn btn-secondary" data-i18n="btnNewTab">New tab</button>
+        <button id="stopAllBtn" class="btn btn-danger" data-i18n="btnStopDebugger">Stop debugger</button>
+        <button id="ungroupAllBtn" class="btn btn-ghost" data-i18n="btnUngroup">
+          Ungroup
+        </button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <span id="groupHeaderLabel">Tabs in MCP Bridge group</span>
+        <span id="tabCount" class="pill">0</span>
+      </div>
+      <ul id="tabList" class="tab-list">
+        <li class="empty" data-i18n="emptyTabs">No tabs in group.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <span data-i18n="sectionActivity">Recent activity</span>
+        <button id="reconnectBtn" class="link-btn" data-i18n="btnReconnect">Reconnect</button>
+      </div>
+      <ul id="activityList" class="activity-list">
+        <li class="empty" data-i18n="emptyActivity">No commands executed yet.</li>
+      </ul>
+    </section>
+
+    <details class="settings">
+      <summary data-i18n="settingsSummary">Connection settings</summary>
+      <form id="settingsForm" class="settings-form">
+        <label>
+          <span data-i18n="labelPort">WebSocket port (default 19222)</span>
+          <input id="portInput" type="number" min="1024" max="65535" required />
+        </label>
+        <label>
+          <span>
+            <span data-i18n="labelTokenPrefix">Optional token</span> (<code>MCP_BRIDGE_TOKEN</code>)
+          </span>
+          <input
+            id="tokenInput"
+            type="password"
+            data-i18n-placeholder="placeholderToken"
+            placeholder="Leave empty if unused"
+          />
+        </label>
+        <label>
+          <span data-i18n="labelGroupTitle">Default tab group name (when agent sends none)</span>
+          <input id="groupTitleInput" type="text" required />
+        </label>
+        <label>
+          <span data-i18n="labelIdleDetach">Auto-detach debugger after idle (sec, 0 = off)</span>
+          <input id="idleDetachInput" type="number" min="0" max="3600" required />
+        </label>
+        <button type="submit" class="btn btn-secondary" data-i18n="btnSaveReconnect">
+          Save and reconnect
+        </button>
+      </form>
+    </details>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
